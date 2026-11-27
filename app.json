@@ -1,7 +1,7 @@
 {
   "id": "imgproxy",
-  "recipe": "imgproxy-v1",
-  "version": "4.0.25.1",
+  "recipe": "imgproxy-v2",
+  "version": "4.0.25.2",
   "publisher": "Lu Yifei",
   "help": "https://github.com/LuYifei-TOS-Apps/tos-imgproxy#readme",
   "official": "https://github.com/imgproxy/imgproxy",
@@ -13,21 +13,21 @@
       "auth": "imgproxy contributors",
       "descript": "Resize and convert images from a read-only NAS directory using an HTTP API.",
       "important": "Use port 19170 on a trusted network. Clients can request files by their path in the mounted directory.",
-      "release_note": "First TOS release with local image processing and remote sources disabled."
+      "release_note": "Declare the image processor's existing UID and GID explicitly."
     },
     "zh-cn": {
       "name": "imgproxy",
       "auth": "imgproxy contributors",
       "descript": "通过 HTTP API 缩放和转换 NAS 只读目录中的图片。",
       "important": "在可信网络内使用 19170 端口。客户端可以按路径请求挂载目录中的文件。",
-      "release_note": "首次发布 TOS 版本，支持本地图片处理，默认禁用远程来源。"
+      "release_note": "明确声明图片处理进程原有的 UID 和 GID。"
     },
     "zh-hk": {
       "name": "imgproxy",
       "auth": "imgproxy contributors",
       "descript": "透過 HTTP API 縮放和轉換 NAS 唯讀目錄中的圖片。",
       "important": "在可信網絡內使用 19170 連接埠。用戶端可按路徑要求掛載目錄中的檔案。",
-      "release_note": "首次發佈 TOS 版本，支援本機圖片處理，預設停用遠端來源。"
+      "release_note": "明確宣告圖片處理程序原有的 UID 與 GID。"
     }
   }
 }
